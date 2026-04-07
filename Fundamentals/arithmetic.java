@@ -9,7 +9,7 @@
         System.out.println(a-b);
         System.out.println(a*b);
         System.out.println(a/b);
-
+        
         int num = 9;
         // int result = num++; 
         // what happens in post increment that value is fetched first and then increment is done 
