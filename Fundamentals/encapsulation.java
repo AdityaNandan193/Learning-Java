@@ -45,13 +45,10 @@ public class encapsulation {
    public static void main(String args[]){
     Human obj = new Human();
     Human obj1 = new Human(23, "Abhishek");//here this age and name values are the arguments
-
     // obj.setage(24);
     // obj.setname("Aditya Nandan");
     System.out.println(obj.getname() + ":" + obj.getage());
     System.out.println(obj1.getname()  + ":" + obj1.getage());
-    
-
     
    }
 
